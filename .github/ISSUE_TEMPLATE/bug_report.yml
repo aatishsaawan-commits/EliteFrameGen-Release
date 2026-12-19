@@ -1,0 +1,68 @@
+name: Bug Report
+description: Report a problem with EliteFrameGen
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing EliteFrameGen. Fill in the fields below so we can reproduce the problem.
+        Export your log in the app with **Export / Share Diagnostic Log** and paste the contents of `last_diagnostic.txt`.
+  - type: input
+    id: app-version
+    attributes:
+      label: App Version
+      description: The version shown in the app.
+      placeholder: "v0.6.0-beta1"
+      value: "v0.6.0-beta1"
+    validations:
+      required: true
+  - type: input
+    id: device-gpu
+    attributes:
+      label: Device Model & SoC / GPU
+      description: Phone model, chipset, and GPU.
+      placeholder: "e.g. Galaxy A52 4G / Snapdragon 720G / Adreno 618, MediaTek / Mali, Exynos"
+    validations:
+      required: true
+  - type: input
+    id: android-rom
+    attributes:
+      label: Android Version & ROM
+      description: Android version and ROM or skin.
+      placeholder: "e.g. Android 16 One UI 8, Android 17, custom ROM"
+    validations:
+      required: true
+  - type: dropdown
+    id: capture-mode
+    attributes:
+      label: Capture Mode
+      options:
+        - MediaProjection (Android screen capture)
+        - Root Capture
+    validations:
+      required: true
+  - type: input
+    id: settings
+    attributes:
+      label: Settings
+      description: Multiplier, Low-Latency Mode, overlay type, and other options you changed.
+      placeholder: "e.g. 2x, Low-Latency Mode ON, Standard touch pass-through"
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+      placeholder: "Steps to reproduce, expected result, actual result. Add screenshots if useful."
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostic-log
+    attributes:
+      label: Diagnostic Log (last_diagnostic.txt)
+      description: Paste the contents of the file exported by **Export / Share Diagnostic Log**.
+      render: text
+    validations:
+      required: true

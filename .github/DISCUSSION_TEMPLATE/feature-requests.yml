@@ -1,0 +1,63 @@
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tell us what you want in EliteFrameGen and why it helps you.
+  - type: input
+    id: app-version
+    attributes:
+      label: App Version
+      placeholder: "v0.6.0-beta1"
+      value: "v0.6.0-beta1"
+    validations:
+      required: true
+  - type: input
+    id: device-gpu
+    attributes:
+      label: Device Model & SoC / GPU
+      description: Phone model, chipset, and GPU.
+      placeholder: "e.g. Galaxy A52 4G / Snapdragon 720G / Adreno 618, MediaTek / Mali, Exynos"
+    validations:
+      required: true
+  - type: input
+    id: android-rom
+    attributes:
+      label: Android Version & ROM
+      description: Android version and ROM or skin.
+      placeholder: "e.g. Android 16 One UI 8, Android 17, custom ROM"
+    validations:
+      required: true
+  - type: dropdown
+    id: capture-mode
+    attributes:
+      label: Capture Mode
+      options:
+        - MediaProjection (Android screen capture)
+        - Root Capture
+    validations:
+      required: true
+  - type: input
+    id: settings
+    attributes:
+      label: Current Settings
+      description: Multiplier, Low-Latency Mode, overlay type, and other options you use.
+      placeholder: "e.g. 2x, Low-Latency Mode ON, Standard touch pass-through"
+    validations:
+      required: true
+  - type: textarea
+    id: feature
+    attributes:
+      label: What should EliteFrameGen do?
+      description: Describe the feature and the problem it solves.
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostic-log
+    attributes:
+      label: Diagnostic Log (last_diagnostic.txt)
+      description: Optional. Paste the contents of the file exported by **Export / Share Diagnostic Log** if the request is about performance or stability.
+      render: text
+    validations:
+      required: false
